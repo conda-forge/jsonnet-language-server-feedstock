@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.17.0"
+  version: "0.18.0"
 
 package:
   name: jsonnet-language-server
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/grafana/jsonnet-language-server/archive/v${{ version }}.tar.gz
-  sha256: 7d51fbd633475f449772c95e410ffb498df5e4e2102c7ac49072a76f38a5b98b
+  sha256: dbb9a00abd004653f83b3ddf29d162e438ab6883bc4b2d0c04d17827f41309b9
 
 build:
   number: 0
